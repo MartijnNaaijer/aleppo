@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it and identify the specific release used."
+title: "Aleppo Codex in Text-Fabric"
+type: dataset
+authors:
+  - family-names: "Naaijer"
+    given-names: "Martijn"
+    orcid: "https://orcid.org/0009-0006-3325-0614"
+    affiliation: "University of Zurich"
+abstract: "The Hebrew Bible according to the Aleppo Codex in Text-Fabric format, in the edition Miqra al pi ha-Masorah on Hebrew Wikisource (he.wikisource.org), segmented and annotated in BHSA style, with every word mapped to BHSA 2021. Part of the CACCHT project."
+license: CC-BY-SA-4.0
+repository-code: "https://github.com/MartijnNaaijer/aleppo"
+keywords:
+  - "Aleppo Codex"
+  - "Hebrew Bible"
+  - "Hebrew"
+  - "Text-Fabric"
+  - "linguistic annotation"
+  - "CACCHT"

@@ -7,7 +7,7 @@
 A [Text-Fabric](https://github.com/annotation/text-fabric) dataset of the Hebrew Bible according to the Aleppo Codex, in the edition
 [**מקרא על פי המסורה**](https://he.wikisource.org/wiki/מקרא_על_פי_המסורה) on Hebrew Wikisource. It is made for direct comparison with
 [BHSA 2021](https://github.com/ETCBC/bhsa): the words are segmented as in the BHSA, the features have the BHSA names and conventions,
-and every word is mapped to its BHSA word. This is a [CACCHT](https://github.com/caccht) dataset.
+and every word is mapped to its BHSA word. This is a [CACCHT](https://caccht.github.io) dataset.
 
 Licence of the text: CC-BY-SA 4.0. Attribution: "מקרא על פי המסורה", he.wikisource.org.
 
@@ -142,3 +142,14 @@ The edition's wikitext (one page per chapter, `<book> <chapter>/טעמים`, dow
 with all its templates (ketiv/qere, textual notes, paragraph marks, paseq, the Decalogue's double accentuation, ...); the words were
 segmented after BHSA 2021 by aligning the consonants of both texts; then normalized and transliterated, and written with
 Text-Fabric's walker. The conversion scripts are not part of this repository.
+
+## Licence and citation
+
+The dataset is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), the licence of the edition it is based on
+(see [LICENSE](LICENSE)). You may use and adapt it, also commercially, if you give credit and share adaptations under the same licence.
+
+Please refer to it as:
+
+Martijn Naaijer (2026). *Aleppo Codex in Text-Fabric* (version 1.0). CACCHT. https://github.com/MartijnNaaijer/aleppo
+
+and credit the edition: "מקרא על פי המסורה", he.wikisource.org.
